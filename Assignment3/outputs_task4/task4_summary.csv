@@ -1,0 +1,11 @@
+,0
+n_regions_with_seq,7
+sequence_max_len,56
+motif_idx,8
+motif_neighbour_idx,32
+discord_idx,12
+change_points_idx,[]
+change_points_dates,
+used_prefixspan,True
+used_stumpy,True
+used_ruptures,True

@@ -1,0 +1,8 @@
+,0
+st_dbscan_clusters_africa,107.0
+st_dbscan_noise_pct,31.9
+st_rf_holdout_rmse,0.3973628044740163
+st_rf_holdout_mae,0.2930030033669054
+st_rf_holdout_r2,0.6408791217640631
+panel_rows,13253.0
+panel_cells,1197.0

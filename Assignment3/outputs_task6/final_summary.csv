@@ -1,0 +1,9 @@
+Task,Method,Metric,Value
+T1 Spatial ML,XGBoost,R²,0.813
+T2 Temporal ML,LinearRegression,MAPE %,14.76
+T3 Co-location (global),r=500km,PI,0.226
+T3 Co-location (region),Africa,PI,0.886
+T4 Change-points,PELT/Binseg,count,2
+T4 Sequences,PrefixSpan,count,15
+T5 ST-RF,RandomForest,R²,0.641
+T5 ST-DBSCAN,Birant-Kut,clusters,107

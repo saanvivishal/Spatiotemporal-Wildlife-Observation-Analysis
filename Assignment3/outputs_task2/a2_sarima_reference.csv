@@ -1,0 +1,2 @@
+model,R2,RMSE,MAE,note
+"SARIMA(1,1,1)(1,1,1)_12 [A2]",0.8874,2343,2143,A2 reference

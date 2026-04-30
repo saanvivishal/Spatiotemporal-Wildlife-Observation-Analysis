@@ -1,0 +1,6 @@
+,0
+n_grid_cells,3975.0
+rf_test_rmse,0.5585924654213144
+rf_test_mae,0.376888224764614
+rf_test_r2,0.7964325367088555
+kmeans_k,7.0

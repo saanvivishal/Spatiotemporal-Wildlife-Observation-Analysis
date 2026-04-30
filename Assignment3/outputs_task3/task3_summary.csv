@@ -1,0 +1,8 @@
+,0
+global_PI_at_100km,0.2028089144838326
+top_region_by_PI,Africa
+top_region_PI,0.8860788334472545
+felidae_dbscan_clusters,196
+elephantidae_dbscan_clusters,50
+cross_K_at_100km,2753906.479513296
+csr_K_at_100km,31415.926535897932
